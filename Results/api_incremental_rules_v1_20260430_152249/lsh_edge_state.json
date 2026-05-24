@@ -1,0 +1,204 @@
+{
+  "ALICE CHEN::QUANTUMSEED LAB": {
+    "edge_key": [
+      "ALICE CHEN",
+      "QUANTUMSEED LAB"
+    ],
+    "id_set": [
+      "ALICE CHEN",
+      "QUANTUMSEED LAB"
+    ],
+    "description": "Alice Chen is the director of QuantumSeed Lab.",
+    "keywords": "founding relationship<SEP>leadership, organization",
+    "source_id": "chunk-20c4f0a206c66ca411fbb5a61cad10df<SEP>chunk-ff6f3d4173788d590798dc02f4641098",
+    "weight": 9.0,
+    "signature": "51701",
+    "label": "51701",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 2,
+    "updated_at": "2026-04-30T07:23:33.257007+00:00"
+  },
+  "ALICE CHEN::BOB LIN": {
+    "edge_key": [
+      "ALICE CHEN",
+      "BOB LIN"
+    ],
+    "id_set": [
+      "ALICE CHEN",
+      "BOB LIN"
+    ],
+    "description": "Bob Lin advises Alice Chen on clinical knowledge graph maintenance.",
+    "keywords": "advisory relationship",
+    "source_id": "chunk-20c4f0a206c66ca411fbb5a61cad10df",
+    "weight": 8.0,
+    "signature": "12261",
+    "label": "12261",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:08.873762+00:00"
+  },
+  "CLINICAL KNOWLEDGE GRAPH MAINTENANCE::QUANTUMSEED LAB": {
+    "edge_key": [
+      "CLINICAL KNOWLEDGE GRAPH MAINTENANCE",
+      "QUANTUMSEED LAB"
+    ],
+    "id_set": [
+      "CLINICAL KNOWLEDGE GRAPH MAINTENANCE",
+      "QUANTUMSEED LAB"
+    ],
+    "description": "QuantumSeed Lab is involved in clinical knowledge graph maintenance.",
+    "keywords": "involvement relationship",
+    "source_id": "chunk-20c4f0a206c66ca411fbb5a61cad10df",
+    "weight": 7.0,
+    "signature": "49141",
+    "label": "49141",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:08.875303+00:00"
+  },
+  "QUANTUMSEED LAB::SMALL HYPERGRAPH": {
+    "edge_key": [
+      "QUANTUMSEED LAB",
+      "SMALL HYPERGRAPH"
+    ],
+    "id_set": [
+      "QUANTUMSEED LAB",
+      "SMALL HYPERGRAPH"
+    ],
+    "description": "QuantumSeed Lab uses a small hypergraph.",
+    "keywords": "usage relationship",
+    "source_id": "chunk-20c4f0a206c66ca411fbb5a61cad10df",
+    "weight": 8.0,
+    "signature": "15349",
+    "label": "15349",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:08.875303+00:00"
+  },
+  "CLINICIANS::SMALL HYPERGRAPH": {
+    "edge_key": [
+      "CLINICIANS",
+      "SMALL HYPERGRAPH"
+    ],
+    "id_set": [
+      "CLINICIANS",
+      "SMALL HYPERGRAPH"
+    ],
+    "description": "The small hypergraph connects clinicians.",
+    "keywords": "connection relationship",
+    "source_id": "chunk-20c4f0a206c66ca411fbb5a61cad10df",
+    "weight": 8.0,
+    "signature": "60399",
+    "label": "60399",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:08.875303+00:00"
+  },
+  "EVIDENCE::SMALL HYPERGRAPH": {
+    "edge_key": [
+      "EVIDENCE",
+      "SMALL HYPERGRAPH"
+    ],
+    "id_set": [
+      "EVIDENCE",
+      "SMALL HYPERGRAPH"
+    ],
+    "description": "The small hypergraph connects evidence.",
+    "keywords": "connection relationship",
+    "source_id": "chunk-20c4f0a206c66ca411fbb5a61cad10df",
+    "weight": 8.0,
+    "signature": "43495",
+    "label": "43495",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:08.875303+00:00"
+  },
+  "SMALL HYPERGRAPH::UPDATE DECISIONS": {
+    "edge_key": [
+      "SMALL HYPERGRAPH",
+      "UPDATE DECISIONS"
+    ],
+    "id_set": [
+      "SMALL HYPERGRAPH",
+      "UPDATE DECISIONS"
+    ],
+    "description": "The small hypergraph connects update decisions.",
+    "keywords": "connection relationship",
+    "source_id": "chunk-20c4f0a206c66ca411fbb5a61cad10df",
+    "weight": 8.0,
+    "signature": "12645",
+    "label": "12645",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:08.875303+00:00"
+  },
+  "BOB LIN::GRAPH MAINTENANCE WORKFLOW": {
+    "edge_key": [
+      "BOB LIN",
+      "GRAPH MAINTENANCE WORKFLOW"
+    ],
+    "id_set": [
+      "BOB LIN",
+      "GRAPH MAINTENANCE WORKFLOW"
+    ],
+    "description": "Bob Lin leads the graph maintenance workflow.",
+    "keywords": "leadership, concept",
+    "source_id": "chunk-ff6f3d4173788d590798dc02f4641098",
+    "weight": 9.0,
+    "signature": "12276",
+    "label": "12276",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:34.890933+00:00"
+  },
+  "CLARA WU::QUANTUMSEED LAB": {
+    "edge_key": [
+      "CLARA WU",
+      "QUANTUMSEED LAB"
+    ],
+    "id_set": [
+      "CLARA WU",
+      "QUANTUMSEED LAB"
+    ],
+    "description": "Clara Wu audits the updates of QuantumSeed Lab.",
+    "keywords": "auditing, organization",
+    "source_id": "chunk-ff6f3d4173788d590798dc02f4641098",
+    "weight": 8.0,
+    "signature": "32245",
+    "label": "32245",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:34.892517+00:00"
+  },
+  "CLARA WU::ENTITY RELATIONS::QUANTUMSEED LAB": {
+    "edge_key": [
+      "CLARA WU",
+      "ENTITY RELATIONS",
+      "QUANTUMSEED LAB"
+    ],
+    "id_set": [
+      "CLARA WU",
+      "ENTITY RELATIONS",
+      "QUANTUMSEED LAB"
+    ],
+    "description": "Clara Wu reviews entity relations in QuantumSeed Lab.",
+    "keywords": "review, entity relations, organization",
+    "source_id": "chunk-ff6f3d4173788d590798dc02f4641098",
+    "weight": 8.0,
+    "signature": "51705",
+    "label": "51705",
+    "active": true,
+    "level": "Low-order Hyperedge",
+    "version": 1,
+    "updated_at": "2026-04-30T07:23:34.892517+00:00"
+  }
+}

@@ -1,0 +1,55 @@
+.icon-selector {
+  width: 120px !important; /* 输入框宽度减半，增加优先级 */
+  max-width: 120px !important;
+}
+
+.icon-selector .ant-select-item-option-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-selector .ant-select-item-option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+}
+
+.icon-selector .ant-select-selection-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 24px;
+  width: 24px;
+}
+
+
+
+.icon-selector .ant-select-dropdown-menu {
+  padding: 8px;
+}
+
+.icon-selector .ant-select-dropdown-menu-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 32px;
+  width: 32px;
+  margin: 4px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.icon-selector .ant-select-dropdown-menu-item:hover {
+  background-color: #f0f2f5;
+  transform: scale(1.05);
+}
+
+.icon-selector .ant-select-dropdown-menu-item-selected {
+  background-color: #e6f7ff;
+}
+
+.icon-selector .ant-select-selection-search-input {
+  text-align: center;
+}

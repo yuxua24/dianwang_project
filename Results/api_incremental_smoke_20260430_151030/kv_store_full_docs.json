@@ -1,0 +1,8 @@
+{
+  "doc-20c4f0a206c66ca411fbb5a61cad10df": {
+    "content": "Alice Chen founded QuantumSeed Lab in Paris in 2024.\nBob Lin advises Alice Chen on clinical knowledge graph maintenance.\nQuantumSeed Lab uses a small hypergraph to connect clinicians, evidence, and update decisions."
+  },
+  "doc-ff6f3d4173788d590798dc02f4641098": {
+    "content": "Alice Chen still directs QuantumSeed Lab, while Bob Lin now leads the graph maintenance workflow.\nClara Wu audits QuantumSeed Lab updates and reviews whether old entity relations should be merged or kept separate."
+  }
+}

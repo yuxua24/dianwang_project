@@ -1,0 +1,29 @@
+.ant-steps-item-active .ant-steps-item-icon {
+  background-color: #34B4AC !important;
+  border-color: #34B4AC !important;
+}
+
+.ant-steps-item-active .ant-steps-item-title {
+  color: #34B4AC !important;
+}
+
+.ant-steps-item-process .ant-steps-item-icon {
+  background-color: #34B4AC !important;
+  border-color: #34B4AC !important;
+}
+
+.ant-steps-item-process .ant-steps-item-title {
+  color: #34B4AC !important;
+}
+
+.ant-steps-line {
+  background-color: #D7ECEB !important;
+}
+
+.ant-steps-item-active::after {
+  background-color: #34B4AC !important;
+}
+
+.ant-steps-item-process::after {
+  background-color: #34B4AC !important;
+}

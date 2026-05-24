@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+button {
+    border: none;
+    border-radius: 20%;
+    /* border-radius; */
+}
+
+/* 自定义组件样式 */
+@layer components {
+    .btn-primary {
+        @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition-colors duration-200;
+    }
+
+    .btn-secondary {
+        @apply bg-gray-500 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded transition-colors duration-200;
+    }
+
+    .card {
+        @apply bg-white shadow-lg rounded-lg p-6 border border-gray-200;
+    }
+
+    .card-hover {
+        @apply card hover:shadow-xl transition-shadow duration-300;
+    }
+
+    .input-field {
+        @apply border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+    }
+
+    .gradient-bg {
+        @apply bg-gradient-to-r from-blue-500 to-purple-600;
+    }
+
+    .glass-effect {
+        @apply backdrop-blur-md bg-white/30 border border-white/20 shadow-lg;
+    }
+}
+
+/* 自定义工具类 */
+@layer utilities {
+    .text-shadow {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .hover-scale {
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .icon-large {
+        width: 2rem !important;
+        height: 2rem !important;
+    }
+
+    .hover-scale:hover {
+        transform: scale(1.05);
+    }
+}
+
+/* 响应式网格布局 */
+.grid-responsive {
+    @apply grid gap-4 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4;
+}
+.ant-pro-layout-content {
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+.ant-pro-layout {
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+.ant-pro-layout-header {
+    background-color: white !important;
+}
+input:focus,
+textarea:focus,
+.ant-input:focus,
+.ant-input-textarea:focus,
+.input-field:focus {
+    /* 强制移除蓝色边框和阴影 */
+    border-color: #34B4A4 !important; /* 绿色边框 */
+    box-shadow: 0 0 0 2px rgba(52, 180, 164, 0.2) !important; /* 绿色光晕 */
+    outline: none !important; /* 移除浏览器默认轮廓 */
+}
+
+/* 针对 Ant Design 组件的额外覆盖 */
+.ant-input-focused,
+.ant-input-textarea-focused {
+    border-color: #34B4A4 !important;
+    box-shadow: 0 0 0 2px rgba(52, 180, 164, 0.2) !important;
+}

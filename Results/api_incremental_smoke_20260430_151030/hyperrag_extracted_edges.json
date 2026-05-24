@@ -1,0 +1,49 @@
+{
+  "edges": [
+    {
+      "entityN": [
+        "ALICE CHEN",
+        "QUANTUMSEED LAB"
+      ],
+      "weight": 8.0,
+      "description": "Alice Chen is the director of QuantumSeed Lab.",
+      "keywords": "direction, leadership",
+      "source_id": "chunk-ff6f3d4173788d590798dc02f4641098",
+      "level_hg": "Low-order Hyperedge"
+    },
+    {
+      "entityN": [
+        "BOB LIN",
+        "GRAPH MAINTENANCE WORKFLOW"
+      ],
+      "weight": 8.0,
+      "description": "Bob Lin leads the graph maintenance workflow.",
+      "keywords": "leadership, workflow",
+      "source_id": "chunk-ff6f3d4173788d590798dc02f4641098",
+      "level_hg": "Low-order Hyperedge"
+    },
+    {
+      "entityN": [
+        "CLARA WU",
+        "QUANTUMSEED LAB"
+      ],
+      "weight": 8.0,
+      "description": "Clara Wu audits the updates of QuantumSeed Lab.",
+      "keywords": "auditing, updates",
+      "source_id": "chunk-ff6f3d4173788d590798dc02f4641098",
+      "level_hg": "Low-order Hyperedge"
+    },
+    {
+      "entityN": [
+        "ALICE CHEN",
+        "QUANTUMSEED LAB",
+        "CLARA WU"
+      ],
+      "weight": 8.0,
+      "description": "Alice Chen directs QuantumSeed Lab where Clara Wu audits the updates.",
+      "keywords": "lab management, audit",
+      "source_id": "chunk-ff6f3d4173788d590798dc02f4641098",
+      "level_hg": "High-order Hyperedge"
+    }
+  ]
+}

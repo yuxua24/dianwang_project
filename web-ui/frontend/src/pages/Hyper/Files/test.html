@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文件功能测试</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .button:hover {
+            background: #0056b3;
+        }
+        .error {
+            color: red;
+            background: #ffe6e6;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        .success {
+            color: green;
+            background: #e6ffe6;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        .file-list {
+            margin: 10px 0;
+        }
+        .file-item {
+            padding: 5px;
+            border-bottom: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+    <h1>文件功能测试页面</h1>
+    
+    <div class="section">
+        <h2>1. 文件上传测试</h2>
+        <input type="file" id="fileInput" multiple accept=".txt,.pdf,.docx,.md">
+        <button class="button" onclick="uploadFiles()">上传文件</button>
+        <div id="uploadResult"></div>
+    </div>
+    
+    <div class="section">
+        <h2>2. 文件列表测试</h2>
+        <button class="button" onclick="getFileList()">获取文件列表</button>
+        <div id="fileList"></div>
+    </div>
+    
+    <div class="section">
+        <h2>3. 文件下载测试</h2>
+        <button class="button" onclick="testDownload()">测试下载</button>
+        <div id="downloadResult"></div>
+    </div>
+    
+    <div class="section">
+        <h2>4. apiuse连接测试</h2>
+        <button class="button" onclick="testApiuse()">测试apiuse连接</button>
+        <div id="apiuseResult"></div>
+    </div>
+
+    <script>
+        const SERVER_URL = 'http://localhost:8000';
+        const APIUSE_SERVER_URL = 'http://localhost:12000';
+        
+        async function uploadFiles() {
+            const fileInput = document.getElementById('fileInput');
+            const files = fileInput.files;
+            
+            if (files.length === 0) {
+                showResult('uploadResult', '请选择文件', 'error');
+                return;
+            }
+            
+            const formData = new FormData();
+            for (let file of files) {
+                formData.append('files', file);
+            }
+            
+            try {
+                const response = await fetch(`${SERVER_URL}/files/upload`, {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showResult('uploadResult', `上传成功: ${JSON.stringify(data, null, 2)}`, 'success');
+                } else {
+                    showResult('uploadResult', `上传失败: ${JSON.stringify(data, null, 2)}`, 'error');
+                }
+            } catch (error) {
+                showResult('uploadResult', `上传错误: ${error.message}`, 'error');
+            }
+        }
+        
+        async function getFileList() {
+            try {
+                const response = await fetch(`${SERVER_URL}/files`);
+                const data = await response.json();
+                
+                if (response.ok) {
+                    const fileListDiv = document.getElementById('fileList');
+                    fileListDiv.innerHTML = '<h3>文件列表:</h3>';
+                    
+                    if (data.files && data.files.length > 0) {
+                        data.files.forEach(file => {
+                            const fileItem = document.createElement('div');
+                            fileItem.className = 'file-item';
+                            fileItem.innerHTML = `
+                                <strong>${file.filename}</strong> (ID: ${file.file_id})<br>
+                                大小: ${file.file_size} bytes<br>
+                                上传时间: ${file.upload_time}<br>
+                                状态: ${file.status}
+                            `;
+                            fileListDiv.appendChild(fileItem);
+                        });
+                    } else {
+                        fileListDiv.innerHTML += '<p>暂无文件</p>';
+                    }
+                } else {
+                    showResult('fileList', `获取文件列表失败: ${JSON.stringify(data, null, 2)}`, 'error');
+                }
+            } catch (error) {
+                showResult('fileList', `获取文件列表错误: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testDownload() {
+            try {
+                // 先获取文件列表
+                const listResponse = await fetch(`${SERVER_URL}/files`);
+                const listData = await listResponse.json();
+                
+                if (!listResponse.ok || !listData.files || listData.files.length === 0) {
+                    showResult('downloadResult', '没有可下载的文件', 'error');
+                    return;
+                }
+                
+                // 测试下载第一个文件
+                const firstFile = listData.files[0];
+                const downloadResponse = await fetch(`${SERVER_URL}/files/${firstFile.file_id}/download`);
+                
+                if (downloadResponse.ok) {
+                    const blob = await downloadResponse.blob();
+                    showResult('downloadResult', `下载成功: ${firstFile.filename}, 大小: ${blob.size} bytes`, 'success');
+                } else {
+                    const errorText = await downloadResponse.text();
+                    showResult('downloadResult', `下载失败: HTTP ${downloadResponse.status} - ${errorText}`, 'error');
+                }
+            } catch (error) {
+                showResult('downloadResult', `下载错误: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testApiuse() {
+            try {
+                const response = await fetch(`${APIUSE_SERVER_URL}/health`);
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    showResult('apiuseResult', `apiuse连接成功: ${JSON.stringify(data, null, 2)}`, 'success');
+                } else {
+                    showResult('apiuseResult', `apiuse连接失败: HTTP ${response.status}`, 'error');
+                }
+            } catch (error) {
+                showResult('apiuseResult', `apiuse连接错误: ${error.message}`, 'error');
+            }
+        }
+        
+        function showResult(elementId, message, type) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `<div class="${type}">${message}</div>`;
+        }
+    </script>
+</body>
+</html>
+

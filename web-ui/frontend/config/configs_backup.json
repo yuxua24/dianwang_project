@@ -1,0 +1,51 @@
+{
+  "defaultConfig": {
+    "apiKey": "",
+    "modelName": "qianwen-2.5",
+    "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "selectedDatabase": "",
+    "maxTokens": 2000,
+    "temperature": 0.7,
+    "embeddingModel": "text-embedding-3-small",
+    "embeddingDim": 1536,
+    "icon": "Zap",
+    "selectedColor": "bg-green-100"
+  },
+  "configs": [
+    {
+      "id": "https://api.chatanywhere.tech/v1",
+      "name": "1",
+      "apiKey": "sk-SaPgZy9fgGoALxYdIXwm9UOd7BzwFX8hpuGkaMHrxkPXsEQe",
+      "modelName": "1",
+      "baseUrl": "1",
+      "selectedDatabase": "",
+      "maxTokens": 2000,
+      "temperature": 0.7,
+      "icon": "RefreshCw"
+    },
+    {
+      "id": "https://api.chatanywhere.tech/v11111",
+      "name": "11",
+      "apiKey": "sk-SaPgZy9fgGoALxYdIXwm9UOd7BzwFX8hpuGkaMHrxkPXsEQe",
+      "modelName": "1",
+      "baseUrl": "https://api.deepseek.com",
+      "selectedDatabase": "",
+      "maxTokens": 2000,
+      "temperature": 0.7,
+      "icon": "Brain",
+      "selectedColor": "bg-gray-100"
+    },
+    {
+      "id": "https://api.chatanywhere",
+      "name": "deepseek",
+      "apiKey": "sk-SaPgZy9fgGoALxYdIXwm9UOd7BzwFX8hpuGkaMHrxkPXsEQe",
+      "modelName": "1",
+      "baseUrl": "https://api.deepseek.com",
+      "selectedDatabase": "",
+      "maxTokens": 2000,
+      "temperature": 0.7,
+      "icon": "Brain",
+      "selectedColor": "bg-green-200"
+    }
+  ]
+}

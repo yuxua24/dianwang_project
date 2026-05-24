@@ -1,0 +1,10 @@
+aiohttp>=3.11,<4
+aioboto3>=13,<16
+hypergraph-db
+nano-vectordb>=0.0.4.3,<0.1
+numpy>=1.26,<2
+openai>=1.65,<2
+pydantic>=2,<3
+tenacity>=8.5,<10
+tiktoken>=0.9,<1
+xxhash>=3.5,<4

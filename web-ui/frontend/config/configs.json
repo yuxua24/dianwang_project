@@ -1,0 +1,31 @@
+{
+  "defaultConfig": {
+    "apiKey": "",
+    "modelProvider": "qianwen",
+    "modelName": "qianwen-2.5",
+    "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "selectedDatabase": "",
+    "maxTokens": 2000,
+    "temperature": 0.7,
+    "embeddingModel": "text-embedding-3-small",
+    "embeddingDim": 1536,
+    "icon": "Zap",
+    "selectedColor": "bg-green-100"
+  },
+  "configs": [
+    {
+      "name": "openai",
+      "apiKey": "sk-SaPgZy9fgGoALxYdIXwm9UOd7BzwFX8hpuGkaMHrxkPXsEQe",
+      "modelProvider": "openai",
+      "modelName": "gpt-4o-mini",
+      "baseUrl": "https://api.chatanywhere.tech/v1",
+      "selectedDatabase": "",
+      "maxTokens": 4000,
+      "temperature": 0.7,
+      "icon": "Brain",
+      "selectedColor": "bg-blue-100",
+      "embeddingModel": "text-embedding-3-small",
+      "embeddingDim": 1536
+    }
+  ]
+}
